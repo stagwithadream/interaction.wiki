@@ -8,7 +8,7 @@ Brew install node
 Brew install watchdog
 sudo gem install cocoapods
 
-**Step:2 **
+**Step:2**
 npm install
 change directory to IOS
 npx pod-install
