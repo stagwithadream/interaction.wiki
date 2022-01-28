@@ -1,4 +1,4 @@
-_**## AWS Pricing Estimate  **_
+_**## AWS Pricing Estimate ##**_
 
 We use the following services provided by AWS for the implementation of various functionalities in our app and website.
 
@@ -8,11 +8,11 @@ We use the following services provided by AWS for the implementation of various 
 
 **Dynamo database.**
 
-**1. EC2 instance: **
+**1. EC2 instance:**
 
 This is a server that receives the requests and responds to them from the app and the hospital management website.
 
-Use Cases:
+**Use Cases:**
 
 1. Survey service: This service helps hospitals to push surveys to parent users.
 
@@ -54,7 +54,7 @@ Also attached is the AWS Estimate report CSV from AWS Website, for detailed info
 
 **AWS Estimate for Testing**
 
-**1. EC2 instance: **
+**1. EC2 instance:**
 
 This is a server that receives the requests and responds to them from the app and the hospital management website.
 Use Cases:
@@ -69,7 +69,7 @@ Linux, 4GB Ram, 2 Cores CPU: 18 USD per month.
 
 This is a secured storage service by AWS. 
 
-Use Cases:
+**Use Cases:**
 
 Each hospital has its own s3 bucket which has videos of its patients.
 
